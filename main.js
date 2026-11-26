@@ -93,7 +93,7 @@
 
   // Count figures up when they first come into view (once)
   var counters = document.querySelectorAll('[data-count]');
-  if (!reduce && 'IntersectionObserver' in window) {
+  if ('IntersectionObserver' in window) {
     var countWatch = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {
         if (!en.isIntersecting) return;
@@ -113,9 +113,9 @@
     counters.forEach(function (el) { countWatch.observe(el); });
   }
 
-  if (reduce || !finePointer) return;
+  if (!finePointer) return;
 
-  // Moving light on glass: each surface tracks the pointer over itself
+  // Moving light on glass: each surface tracks the pointer over itself (no movement, so kept for reduced motion)
   document.querySelectorAll('.glass, .tile-brand').forEach(function (el) {
     el.addEventListener('pointermove', function (e) {
       var r = el.getBoundingClientRect();
@@ -125,6 +125,8 @@
     });
     el.addEventListener('pointerleave', function () { el.classList.remove('lit'); });
   });
+
+  if (reduce) return;
 
   // Soft 3D tilt on cards (max 4 degrees), eases back on leave
   document.querySelectorAll('.tilt').forEach(function (el) {

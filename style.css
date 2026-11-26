@@ -235,7 +235,14 @@ p{color:var(--ink-2)}
   .footer-grid{grid-template-columns:1fr}
   .footer-base{flex-direction:column}
 }
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+/* Reduced motion: keep gentle fades and light, drop movement */
+@media (prefers-reduced-motion:reduce){
+  .js .reveal{opacity:0;transition:opacity .7s ease}
+  .js .reveal.in{opacity:1}
+  .js .rise{animation:fadein .8s ease both;animation-delay:calc(var(--i,0) * 90ms + 120ms)}
+  .tile:hover,.person:hover,.audience li:hover{transform:none}
+}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
 
 /* Demo label (demo mode only) */
 .demo-badge{position:fixed;left:16px;bottom:16px;z-index:41;font:500 12.5px var(--head);padding:8px 14px;border-radius:99px;background:rgba(255,255,255,.85);border:1px solid var(--line);color:var(--ink-2);box-shadow:0 8px 20px -12px rgba(20,40,90,.3)}
@@ -297,3 +304,6 @@ p{color:var(--ink-2)}
 }
 
 [data-count]{font-variant-numeric:tabular-nums}
+
+/* Counting figures always match the text around them */
+.hero-stat strong [data-count],.figure strong [data-count]{font:inherit;color:inherit;letter-spacing:inherit;display:inline}
