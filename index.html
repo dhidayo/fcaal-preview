@@ -1,0 +1,902 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<!-- FCAAL preview build 7 (single-file) -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FCAAL | Distressed debt resolution and alternative asset management</title>
+<meta name="description" content="Frontier Capital Alternative Assets Limited is a specialist distressed debt resolution and alternative asset management company based in Lagos, Nigeria.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1c1c55">
+<meta property="og:title" content="Frontier Capital Alternative Assets Limited">
+<meta property="og:description" content="Practical solutions for lenders, borrowers and investors in Nigeria's non-performing loan market.">
+<meta property="og:image" content="hero-sky.jpg">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="hero-sky.jpg">
+<style>
+/*
+  FCAAL website, build 7
+  VOICE   Modern financial-advisory site: bright, airy, confident. Inspired by the Finovate and Consora themes.
+  IDEA    FCAAL's own sky-and-tower photo carries the brand; a deep indigo band and glass cards give depth.
+  COLOUR  From the FCAAL logo: deep indigo anchor, FCAAL blue accent, green for small highlights.
+  TYPE    Lexend light for large headings, DM Sans for text.
+  SHAPES  Cards 28px, inner tiles 18px, inputs 14px, buttons full pill.
+*/
+:root{
+  --canvas:#f5f6fa;
+  --white:#ffffff;
+  --ink:#151638;
+  --ink-2:#4d5373;
+  --line:rgba(21,22,56,.10);
+  --indigo:#1c1c55;
+  --indigo-2:#2c2c78;
+  --indigo-3:#3c3c90;
+  --blue:#0077b6;
+  --sky:#7fd3ff;
+  --brand-blue:#0090d8;
+  --green:#00a854;
+  --mark:#c9ecff;
+  --r:28px;
+  --ease:cubic-bezier(.23,1,.32,1);
+  --ease-in-out:cubic-bezier(.77,0,.175,1);
+  --head:"Lexend",system-ui,sans-serif;
+  --body:"DM Sans",system-ui,sans-serif;
+  --shadow:0 1px 2px rgba(21,22,56,.05),0 24px 48px -24px rgba(21,22,56,.25);
+}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:100px;-webkit-text-size-adjust:100%}
+body{font-family:var(--body);font-size:17px;line-height:1.6;color:var(--ink);background:var(--canvas);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+h1,h2,h3{font-family:var(--head);color:var(--ink);text-wrap:balance}
+h2{font-size:clamp(2rem,4vw,3.25rem);font-weight:300;line-height:1.1;letter-spacing:-.03em}
+h3{font-size:1.2rem;font-weight:500;line-height:1.3;letter-spacing:-.01em}
+h1 em,h2 em{font-style:normal;color:var(--blue)}
+p{color:var(--ink-2)}
+.ico{width:1.2em;height:1.2em;flex:none}
+:focus-visible{outline:3px solid var(--brand-blue);outline-offset:3px;border-radius:10px}
+.wrap{width:min(1240px,100% - 48px);margin-inline:auto}
+.section{padding:110px 0}
+.section-head{margin-bottom:48px;max-width:640px}
+
+/* Scroll progress line */
+.progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:60;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--brand-blue),var(--green))}
+
+/* Tags (small pill labels) */
+.tag{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;font-size:.82rem;font-weight:500;color:var(--indigo-2);background:var(--white);border:1px solid var(--line);margin-bottom:22px}
+.tag::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--green)}
+.tag-glass{color:#fff;background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.3);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.tag-dark{color:#dfe3ff;background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18)}
+
+/* Glass */
+.glass{background:rgba(255,255,255,.62);border:1px solid rgba(255,255,255,.8);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),var(--shadow);backdrop-filter:blur(20px) saturate(170%);-webkit-backdrop-filter:blur(20px) saturate(170%)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.glass{background:rgba(255,255,255,.92)}}
+
+/* Buttons: pill label + round arrow (Finovate style) */
+.cta{display:inline-flex;align-items:center;gap:6px;cursor:pointer;border:0;background:none;font:inherit;padding:0}
+.cta-label{display:inline-flex;align-items:center;min-height:50px;padding:0 26px;border-radius:999px;background:var(--indigo);color:#fff;font-family:var(--head);font-weight:500;font-size:.98rem;white-space:nowrap;transition:background-color .3s ease}
+.cta-arrow{width:50px;height:50px;border-radius:50%;display:grid;place-items:center;background:var(--indigo);color:#fff;font-size:20px;transition:transform .5s var(--ease),background-color .3s ease}
+.cta:hover .cta-label,.cta:hover .cta-arrow{background:var(--indigo-2)}
+.cta:hover .cta-arrow{transform:rotate(45deg)}
+.cta:active{transform:scale(.98)}
+.cta-light .cta-label,.cta-light .cta-arrow{background:#fff;color:var(--indigo)}
+.cta-light:hover .cta-label,.cta-light:hover .cta-arrow{background:#eef4ff}
+.cta-full{width:100%}
+.cta-full .cta-label{flex:1;justify-content:center}
+.btn-ghost{display:inline-flex;align-items:center;min-height:50px;padding:0 26px;border-radius:999px;font-family:var(--head);font-weight:500;font-size:.98rem;color:#fff;border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.08);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:background-color .3s ease}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.btn-ghost-dark{color:#fff}
+
+/* Navigation */
+.nav-wrap{position:fixed;top:16px;left:0;right:0;z-index:50;padding:0 16px}
+.nav{width:min(1240px,100%);margin:0 auto;height:72px;display:flex;align-items:center;gap:20px;padding:0 10px 0 14px;border-radius:999px;background:rgba(255,255,255,.75);border:1px solid rgba(255,255,255,.9);box-shadow:inset 0 1px 0 #fff,0 14px 36px -18px rgba(21,22,56,.35);backdrop-filter:blur(22px) saturate(170%);-webkit-backdrop-filter:blur(22px) saturate(170%);transition:background-color .4s ease,border-color .4s ease,box-shadow .4s ease}
+.nav.on-dark{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.28);box-shadow:inset 0 1px 0 rgba(255,255,255,.25)}
+.brand{display:flex;align-items:center;gap:10px;margin-right:auto}
+.brand-logo{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:#fff;box-shadow:0 4px 14px -6px rgba(21,22,56,.35)}
+.brand-logo img{width:30px;height:auto}
+.brand-text{display:flex;flex-direction:column;line-height:1.05}
+.brand-text strong{font-family:var(--head);font-weight:600;font-size:1.08rem;letter-spacing:.05em;color:var(--ink);transition:color .4s ease}
+.brand-text small{font-size:.74rem;color:var(--ink-2);transition:color .4s ease}
+.nav-links{display:flex;gap:2px}
+.nav-links a{display:block;padding:10px 15px;border-radius:999px;font-size:.96rem;font-weight:500;color:var(--ink-2);transition:color .3s ease,background-color .3s ease}
+.nav-links a:hover,.nav-links a.active{color:var(--indigo);background:rgba(28,28,85,.07)}
+.on-dark .brand-text strong,.on-dark .nav-links a{color:#fff}
+.on-dark .brand-text small{color:rgba(255,255,255,.75)}
+.on-dark .nav-links a:hover,.on-dark .nav-links a.active{color:#fff;background:rgba(255,255,255,.16)}
+.on-dark .nav-cta .cta-label,.on-dark .nav-cta .cta-arrow{background:#fff;color:var(--indigo)}
+.nav-cta .cta-label{min-height:46px;padding:0 20px;font-size:.92rem}
+.nav-cta .cta-arrow{width:46px;height:46px;font-size:18px}
+.burger{display:none;width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;font-size:22px}
+.burger span{display:grid;place-items:center}
+.burger .ico-close{display:none}
+.menu-open .burger .ico-open{display:none}
+.menu-open .burger .ico-close{display:grid}
+.menu{position:fixed;inset:0;z-index:45;padding:120px 28px 40px;display:flex;flex-direction:column;gap:30px;background:rgba(245,246,250,.92);backdrop-filter:blur(26px);-webkit-backdrop-filter:blur(26px);opacity:0;visibility:hidden;transition:opacity .4s var(--ease),visibility .4s}
+.menu-open .menu{opacity:1;visibility:visible}
+.menu-open .nav{background:#fff}
+.menu-open .on-dark .brand-text strong{color:var(--ink)}
+.menu li{overflow:hidden}
+.menu li a{display:block;font-family:var(--head);font-size:2.1rem;font-weight:300;padding:6px 0;transform:translateY(100%);transition:transform .6s var(--ease) var(--d)}
+.menu-open .menu li a{transform:none}
+
+/* Hero */
+.hero{position:relative;min-height:min(100dvh,940px);display:flex;align-items:center;padding:150px 0 190px;overflow:hidden;background:var(--indigo)}
+.hero-media{position:absolute;inset:-30px;background:url(hero-sky.jpg) 70% 30%/cover no-repeat}
+.hero-shade{position:absolute;inset:0;background:linear-gradient(100deg,rgba(18,18,58,.88) 0%,rgba(28,28,85,.62) 38%,rgba(28,28,85,.10) 70%),linear-gradient(0deg,rgba(18,18,58,.55),transparent 40%)}
+.hero-inner{position:relative;z-index:2}
+.hero-title{font-size:clamp(2.8rem,6.6vw,5.6rem);font-weight:300;line-height:1.02;letter-spacing:-.04em;color:#fff;max-width:13ch}
+.hero-title em{color:var(--sky);font-weight:400}
+.hero-lead{font-size:1.2rem;color:rgba(255,255,255,.86);max-width:44ch;margin:28px 0 36px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.word{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em;margin-bottom:-.08em}
+.word>span{display:inline-block}
+
+/* Key figures overlapping the hero */
+.stats{position:relative;z-index:3;margin-top:-120px;display:grid;grid-template-columns:1fr 1fr 1.25fr;gap:20px}
+.stat{position:relative;border-radius:var(--r);padding:30px;min-height:240px;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;overflow:hidden;box-shadow:var(--shadow)}
+.stat-ico{position:absolute;top:26px;left:30px;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;font-size:26px}
+.stat-num{font-family:var(--head);font-size:clamp(2.6rem,4.4vw,3.6rem);font-weight:400;letter-spacing:-.045em;line-height:1}
+.stat-num [data-count]{font:inherit;color:inherit;letter-spacing:inherit;font-variant-numeric:tabular-nums}
+.stat-white{background:#fff}
+.stat-white .stat-ico{color:var(--brand-blue);background:rgba(0,144,216,.1)}
+.stat-white .stat-num{color:var(--indigo)}
+.stat-indigo{background:linear-gradient(150deg,var(--indigo-3),var(--indigo) 70%)}
+.stat-indigo .stat-ico{color:#fff;background:rgba(255,255,255,.12)}
+.stat-indigo .stat-num{color:#fff}
+.stat-indigo p{color:rgba(255,255,255,.8)}
+.stat-indigo::after{content:"";position:absolute;width:280px;height:280px;right:-90px;top:-110px;border-radius:50%;background:radial-gradient(circle,rgba(127,211,255,.35),transparent 70%)}
+.stat-photo{padding:14px}
+.stat-photo>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.stat-photo:hover>img{transform:scale(1.05)}
+.stat-glass{position:relative;border-radius:20px;padding:20px 22px;display:flex;gap:16px;align-items:center}
+.stat-glass .stat-ico{position:static;color:#fff;background:linear-gradient(140deg,var(--brand-blue),var(--indigo-3))}
+.stat-glass p{color:var(--ink-2);font-size:.97rem;line-height:1.45}
+.stat-glass strong{color:var(--ink);font-family:var(--head);font-weight:500}
+
+/* Marquee */
+.marquee{margin-top:90px;overflow:hidden;padding:26px 0;border-block:1px solid var(--line);-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.marquee-track{display:flex;align-items:center;gap:40px;width:max-content;animation:marquee 40s linear infinite}
+.marquee span{font-family:var(--head);font-weight:300;font-size:clamp(1.6rem,3vw,2.4rem);letter-spacing:-.02em;color:var(--indigo-2);white-space:nowrap}
+.marquee img{width:26px;opacity:.9}
+.marquee:hover .marquee-track{animation-play-state:paused}
+@keyframes marquee{to{transform:translateX(-50%)}}
+
+/* About */
+.about{display:grid;grid-template-columns:1.2fr 1fr;gap:72px;align-items:center}
+.statement{font-family:var(--head);font-weight:300;font-size:clamp(1.6rem,2.8vw,2.35rem);line-height:1.3;letter-spacing:-.02em;color:var(--ink)}
+.statement{view-timeline-name:--stmt}
+.statement[data-ready] .w{color:rgba(21,22,56,.18);animation:lit linear both;animation-timeline:--stmt}
+@keyframes lit{to{color:var(--ink)}}
+.audience{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:48px;padding-top:32px;border-top:1px solid var(--line)}
+.audience strong{display:block;font-family:var(--head);font-weight:500;font-size:1.08rem;margin:14px 0 4px}
+.audience p{font-size:.95rem}
+.aud-ico{width:48px;height:48px;border-radius:16px;display:grid;place-items:center;font-size:24px;color:var(--indigo-3);background:#fff;box-shadow:0 8px 20px -12px rgba(21,22,56,.3);transition:transform .4s var(--ease)}
+.audience li:hover .aud-ico{transform:translateY(-3px) rotate(-6deg)}
+.about-media{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:4/5;box-shadow:var(--shadow)}
+.about-media>img{width:100%;height:100%;object-fit:cover}
+.about-badge{position:absolute;left:18px;right:18px;bottom:18px;border-radius:20px;padding:16px 18px;display:flex;gap:14px;align-items:center;font-family:var(--head);font-weight:500;font-size:1rem;color:var(--ink)}
+.badge-ico{width:44px;height:44px;flex:none;border-radius:14px;display:grid;place-items:center;font-size:22px;color:#fff;background:linear-gradient(140deg,var(--green),var(--brand-blue))}
+
+/* Services band */
+.band{position:relative;overflow:hidden;border-radius:36px;padding:72px 56px 56px;background:linear-gradient(160deg,#24246a,var(--indigo) 55%,#141445)}
+.band-glow{position:absolute;inset:0;pointer-events:none;background:radial-gradient(40% 50% at 90% 0%,rgba(0,144,216,.35),transparent 70%),radial-gradient(35% 45% at 0% 100%,rgba(0,168,84,.22),transparent 70%)}
+.band-head{position:relative;display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:48px}
+.band h2{color:#fff;max-width:14ch}
+.band h2 em{color:var(--sky)}
+.services{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.service{position:relative;border-radius:var(--r);padding:12px 12px 28px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);display:flex;flex-direction:column}
+.service-img{border-radius:20px 20px 20px 70px;overflow:hidden;aspect-ratio:4/3}
+.service-img img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.service:hover .service-img img{transform:scale(1.07)}
+.service-body{padding:22px 16px 0}
+.service-ico{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:23px;color:var(--indigo);background:var(--sky);margin-bottom:16px}
+.service h3{color:#fff;font-size:1.3rem;margin-bottom:8px}
+.service p{color:rgba(255,255,255,.76);font-size:.97rem}
+.service-arrow{position:absolute;top:24px;right:24px;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font-size:20px;color:var(--indigo);background:#fff;transition:transform .5s var(--ease)}
+.service:hover .service-arrow{transform:rotate(45deg) scale(1.06)}
+
+/* Portfolio feature */
+.feature{position:relative;border-radius:36px;overflow:hidden;min-height:620px;display:flex;align-items:center;padding:48px;box-shadow:var(--shadow)}
+.feature-bg{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover}
+.feature::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(18,18,58,.35),transparent 60%)}
+.feature-card{position:relative;z-index:2;max-width:520px;border-radius:var(--r);padding:44px}
+.feature-card p{margin:16px 0 22px}
+mark{background:linear-gradient(transparent 52%,var(--mark) 52%);color:inherit;padding:0 .08em}
+.checks{display:grid;gap:12px;margin-bottom:30px}
+.checks li{display:flex;gap:12px;align-items:center;color:var(--ink);font-weight:500}
+.checks .ico{width:26px;height:26px;padding:5px;border-radius:50%;color:#fff;background:var(--green)}
+
+/* People */
+.people{display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+.person{border-radius:var(--r);padding:30px 22px 26px;background:#fff;box-shadow:0 1px 2px rgba(21,22,56,.04),0 18px 36px -26px rgba(21,22,56,.35);text-align:center}
+.ring{position:relative;width:104px;height:104px;margin:0 auto 20px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(from var(--a,0deg),var(--brand-blue),var(--green),var(--indigo-3),var(--brand-blue))}
+.ring::before{content:"";position:absolute;inset:4px;border-radius:50%;background:#fff}
+.avatar{position:relative;width:86px;height:86px;border-radius:50%;display:grid;place-items:center;font-family:var(--head);font-size:1.5rem;font-weight:400;letter-spacing:.04em;color:#fff;background:linear-gradient(140deg,var(--indigo-3),var(--indigo))}
+.person h3{font-size:1.08rem}
+.role{color:var(--blue);font-weight:500;font-size:.93rem;margin:4px 0 8px}
+.note{font-size:.88rem;line-height:1.45}
+@property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
+
+/* FAQ */
+.faq{display:grid;grid-template-columns:.85fr 1.15fr;gap:72px;align-items:start}
+.faq-head p{margin:18px 0 28px;max-width:36ch}
+.faq-list{display:grid;gap:14px}
+.faq-item{border-radius:22px;background:#fff;box-shadow:0 1px 2px rgba(21,22,56,.04),0 14px 30px -24px rgba(21,22,56,.35);transition:box-shadow .4s ease}
+.faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 24px;border:0;background:none;cursor:pointer;text-align:left;font-family:var(--head);font-size:1.1rem;font-weight:400;color:var(--ink);min-height:48px}
+.faq-ico{width:40px;height:40px;flex:none;border-radius:50%;display:grid;place-items:center;font-size:20px;color:var(--indigo);background:var(--canvas);transition:transform .45s var(--ease),background-color .3s ease,color .3s ease}
+.faq-item.open .faq-ico{transform:rotate(45deg);background:var(--indigo);color:#fff}
+.faq-a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s var(--ease)}
+.faq-a>div{overflow:hidden}
+.faq-a p{padding:0 24px 24px;max-width:60ch}
+.faq-item.open .faq-a{grid-template-rows:1fr}
+
+/* Contact */
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch}
+.contact-panel{position:relative;border-radius:36px;overflow:hidden;min-height:600px;display:flex;align-items:flex-end;padding:40px}
+.contact-panel>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.contact-panel::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(18,18,58,.15),rgba(18,18,58,.88) 70%)}
+.contact-panel-inner{position:relative;z-index:2;width:100%}
+.contact-panel h2{color:#fff}
+.contact-panel h2 em{color:var(--sky)}
+.contact-panel-inner>p{color:rgba(255,255,255,.84);margin:14px 0 24px;max-width:40ch}
+.contact-list{position:relative;border-radius:22px;padding:20px 22px;display:grid;gap:16px;background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.3);box-shadow:inset 0 1px 0 rgba(255,255,255,.3)}
+.contact-list li{display:flex;gap:14px;align-items:flex-start;color:rgba(255,255,255,.9);font-size:.97rem}
+.contact-list a{color:#fff;font-weight:600;text-decoration:underline;text-decoration-color:rgba(255,255,255,.4);text-underline-offset:3px}
+.ci{width:40px;height:40px;flex:none;border-radius:12px;display:grid;place-items:center;font-size:20px;color:var(--indigo);background:#fff}
+.form{border-radius:36px;background:#fff;padding:44px;display:grid;gap:18px;align-content:start;box-shadow:var(--shadow)}
+.form h3{font-size:1.6rem;font-weight:400;letter-spacing:-.02em;margin-bottom:4px}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.field{display:grid;gap:8px}
+.field label{font-size:.92rem;font-weight:600;color:var(--ink)}
+.field input,.field select,.field textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--canvas);border:1px solid transparent;border-radius:14px;padding:14px 16px;min-height:50px;transition:border-color .2s ease,box-shadow .2s ease,background-color .2s ease;resize:vertical}
+.field select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--ink-2) 50%),linear-gradient(135deg,var(--ink-2) 50%,transparent 50%);background-position:calc(100% - 22px) 54%,calc(100% - 16px) 54%;background-size:6px 6px;background-repeat:no-repeat}
+.field input:hover,.field select:hover,.field textarea:hover{border-color:#cfd5e6}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;background:#fff;border-color:var(--brand-blue);box-shadow:0 0 0 4px rgba(0,144,216,.16)}
+.hp{position:absolute;left:-9999px}
+.form-status{font-size:.97rem;min-height:1.4em}
+.form-status.ok{color:#047a3d}.form-status.err{color:#b42318}
+
+/* Footer */
+.footer{margin-top:40px;padding:90px 0 30px;background:#fff;border-radius:44px 44px 0 0}
+.footer-top{display:grid;grid-template-columns:1.4fr 1fr;gap:56px;padding-bottom:56px;border-bottom:1px solid var(--line)}
+.footer-cta h2{margin:28px 0 30px;max-width:16ch}
+.brand-dark .brand-text strong{color:var(--ink)}
+.footer-cols{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-content:end}
+.footer h3{font-size:.85rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin-bottom:12px}
+.footer-cols p{color:var(--ink);line-height:1.7}
+.footer-cols a:hover{color:var(--blue)}
+.footer-links{display:flex;flex-wrap:wrap;gap:8px 32px;padding:28px 0;border-bottom:1px solid var(--line)}
+.footer-links a{color:var(--ink-2);font-weight:500}
+.footer-links a:hover{color:var(--indigo)}
+.footer-base{display:flex;justify-content:space-between;gap:16px;padding-top:24px;font-size:.88rem;color:var(--ink-2)}
+.demo-badge{position:fixed;left:16px;bottom:16px;z-index:41;font:500 12.5px var(--head);padding:8px 14px;border-radius:99px;background:rgba(255,255,255,.88);border:1px solid var(--line);color:var(--ink-2);box-shadow:0 8px 20px -12px rgba(21,22,56,.3)}
+
+/* ---------- Motion ----------
+   Hero words rise out of a mask; sections reveal in reading order; figures count up;
+   the statement lights up as you read; photos drift on scroll; cards tilt and catch light;
+   the team rings turn on hover; FAQ answers open smoothly. Gentle fades only for reduced motion. */
+.glass,.service,.stat-indigo,.person,.faq-item{isolation:isolate}
+.glass::before,.service::before,.stat-indigo::before,.person::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-1;opacity:0;transition:opacity .4s ease;background:radial-gradient(380px circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.7),transparent 45%)}
+.service::before,.stat-indigo::before{background:radial-gradient(380px circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.18),transparent 45%)}
+.person{position:relative}
+.person::before{background:radial-gradient(300px circle at var(--mx,50%) var(--my,50%),rgba(0,144,216,.10),transparent 50%)}
+.lit::before{opacity:1}
+
+@media (prefers-reduced-motion:no-preference){
+  .js .hero-media{animation:settle 2.6s var(--ease) both}
+  .js .rise{animation:rise 1s var(--ease) both;animation-delay:calc(var(--i,0) * 90ms + 150ms)}
+  .js .word>span{animation:wordup 1.1s var(--ease) both;animation-delay:calc(var(--i,0) * 70ms + 250ms)}
+  .js .reveal{opacity:0;transform:translateY(36px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+  .js .reveal.in{opacity:1;transform:none}
+  .person:hover .ring{animation:spin 2.4s linear infinite}
+}
+@media (prefers-reduced-motion:reduce){
+  .js .rise,.js .word>span{animation:fadein .8s ease both;animation-delay:calc(var(--i,0) * 60ms + 100ms)}
+  .js .reveal{opacity:0;transition:opacity .7s ease}
+  .js .reveal.in{opacity:1}
+  .marquee-track{animation-duration:120s}
+}
+@keyframes settle{from{transform:scale(1.12)}to{transform:scale(1)}}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes wordup{from{transform:translateY(105%)}to{transform:none}}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+@keyframes spin{to{--a:360deg}}
+@supports (animation-timeline:scroll()){
+  .progress{animation:grow linear both;animation-timeline:scroll(root)}
+}
+@keyframes grow{to{transform:scaleX(1)}}
+@supports (animation-timeline:view()){
+  @media (prefers-reduced-motion:no-preference){
+    .feature-bg,.about-media>img,.contact-panel>img{animation:pan linear both;animation-timeline:view();animation-range:entry 0% exit 100%}
+  }
+}
+@keyframes pan{from{transform:translateY(-6%) scale(1.14)}to{transform:translateY(6%) scale(1.14)}}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1180px){
+  .people{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:1080px){
+  .nav-links,.nav-cta{display:none}
+  .burger{display:grid;place-items:center}
+}
+@media (max-width:960px){
+  .section{padding:84px 0}
+  .stats{grid-template-columns:1fr 1fr}
+  .stat-photo{grid-column:span 2;min-height:220px}
+  .about,.faq,.contact,.footer-top{grid-template-columns:1fr}
+  .about{gap:44px}
+  .about-media{aspect-ratio:16/11}
+  .services{grid-template-columns:1fr}
+  .service-img{aspect-ratio:16/9}
+  .band{padding:52px 24px 24px;border-radius:30px}
+  .feature{padding:20px;min-height:auto;align-items:flex-end;padding-top:260px}
+  .feature-card{padding:30px}
+  .faq{gap:36px}
+  .contact-panel{min-height:520px}
+}
+@media (max-width:640px){
+  body{font-size:16.5px}
+  .wrap{width:calc(100% - 32px)}
+  .hero{padding:130px 0 170px;min-height:auto}
+  .hero-shade{background:linear-gradient(180deg,rgba(18,18,58,.78) 0%,rgba(24,24,72,.66) 55%,rgba(18,18,58,.85) 100%)}
+  .hero-media{background-position:62% 30%}
+  .hero-lead{font-size:1.08rem}
+  .stats{grid-template-columns:1fr;margin-top:-110px}
+  .stat-photo{grid-column:auto}
+  .stat{min-height:200px}
+  .audience{grid-template-columns:1fr;gap:22px}
+  .people{grid-template-columns:1fr 1fr;gap:12px}
+  .person{padding:24px 14px}
+  .ring{width:84px;height:84px}.avatar{width:70px;height:70px;font-size:1.2rem}
+  .field-row{grid-template-columns:1fr}
+  .form{padding:28px 22px;border-radius:28px}
+  .contact-panel{padding:24px;border-radius:28px}
+  .nav{height:64px}
+  .brand-text small{display:none}
+  .footer{border-radius:32px 32px 0 0}
+  .footer-cols{grid-template-columns:1fr}
+  .footer-base{flex-direction:column}
+}
+
+</style>
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
+
+<header class="nav-wrap">
+  <nav class="nav on-dark" aria-label="Main">
+    <a class="brand" href="#top" aria-label="FCAAL home">
+      <span class="brand-logo"><img src="logo.png" alt="" width="34" height="32"></span>
+      <span class="brand-text"><strong>FCAAL</strong><small>Alternative Assets</small></span>
+    </a>
+    <ul class="nav-links">
+              <li><a href="#about">About</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#portfolio">Portfolio</a></li>
+              <li><a href="#people">People</a></li>
+              <li><a href="#contact">Contact</a></li>
+          </ul>
+    <a class="cta nav-cta" href="#contact"><span class="cta-label">Contact us</span><span class="cta-arrow"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M198,64V168a6,6,0,0,1-12,0V78.48L68.24,196.24a6,6,0,0,1-8.48-8.48L177.52,70H88a6,6,0,0,1,0-12H192A6,6,0,0,1,198,64Z"/></svg></span></a>
+    <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+      <span class="ico-open"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M222,128a6,6,0,0,1-6,6H40a6,6,0,0,1,0-12H216A6,6,0,0,1,222,128ZM40,70H216a6,6,0,0,0,0-12H40a6,6,0,0,0,0,12ZM216,186H40a6,6,0,0,0,0,12H216a6,6,0,0,0,0-12Z"/></svg></span><span class="ico-close"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M204.24,195.76a6,6,0,1,1-8.48,8.48L128,136.49,60.24,204.24a6,6,0,0,1-8.48-8.48L119.51,128,51.76,60.24a6,6,0,0,1,8.48-8.48L128,119.51l67.76-67.75a6,6,0,0,1,8.48,8.48L136.49,128Z"/></svg></span>
+    </button>
+  </nav>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <ul>
+          <li style="--d:50ms"><a href="#about">About</a></li>
+          <li style="--d:100ms"><a href="#services">Services</a></li>
+          <li style="--d:150ms"><a href="#portfolio">Portfolio</a></li>
+          <li style="--d:200ms"><a href="#people">People</a></li>
+          <li style="--d:250ms"><a href="#contact">Contact</a></li>
+      </ul>
+  <a class="cta" href="#contact"><span class="cta-label">Contact us</span><span class="cta-arrow"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M198,64V168a6,6,0,0,1-12,0V78.48L68.24,196.24a6,6,0,0,1-8.48-8.48L177.52,70H88a6,6,0,0,1,0-12H192A6,6,0,0,1,198,64Z"/></svg></span></a>
+</div>
+<main id="top">
+
+  <!-- HERO: FCAAL's own sky-and-tower photograph, headline set over it -->
+  <section class="hero">
+    <div class="hero-media" aria-hidden="true"></div>
+    <div class="hero-shade" aria-hidden="true"></div>
+    <div class="wrap hero-inner">
+      <p class="tag tag-glass rise" style="--i:0">Distressed debt &amp; alternative assets</p>
+      <h1 class="hero-title" data-split>Turning bad loans into <em>good outcomes.</em></h1>
+      <p class="hero-lead rise" style="--i:7">We help lenders, borrowers and investors resolve non-performing loans with practical, creative solutions.</p>
+      <div class="hero-actions rise" style="--i:8">
+        <a class="cta cta-light magnetic" href="#contact"><span class="cta-label">Contact us</span><span class="cta-arrow"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M198,64V168a6,6,0,0,1-12,0V78.48L68.24,196.24a6,6,0,0,1-8.48-8.48L177.52,70H88a6,6,0,0,1,0-12H192A6,6,0,0,1,198,64Z"/></svg></span></a>
+        <a class="btn-ghost" href="#services">Our services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- KEY FIGURES: three different surfaces overlapping the hero -->
+  <section class="wrap stats" aria-label="Key figures">
+    <article class="stat stat-white tilt reveal">
+      <span class="stat-ico"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M230,208a6,6,0,0,1-6,6H32a6,6,0,0,1-6-6V48a6,6,0,0,1,12,0V161.52l53.76-53.76a6,6,0,0,1,8.48,0L128,135.51,185.52,78H160a6,6,0,0,1,0-12h40a6,6,0,0,1,6,6v40a6,6,0,0,1-12,0V86.48l-61.76,61.76a6,6,0,0,1-8.48,0L96,120.49l-58,58V202H224A6,6,0,0,1,230,208Z"/></svg></span>
+      <strong class="stat-num">&#8358;<span data-count="400">400</span>bn+</strong>
+      <p>Assets under management</p>
+    </article>
+    <article class="stat stat-indigo tilt reveal">
+      <span class="stat-ico"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M237.57,133.77l-32-80h0a6,6,0,0,0-6.86-3.63L134,64.52V40a6,6,0,0,0-12,0V67.19l-67.3,15a6,6,0,0,0-4.27,3.63h0v0l-32,80A6.1,6.1,0,0,0,18,168c0,21.86,23.31,30,38,30s38-8.14,38-30a6.1,6.1,0,0,0-.43-2.23L64.19,92.33,122,79.48V210H104a6,6,0,0,0,0,12h48a6,6,0,0,0,0-12H134V76.81l56.21-12.49-27.78,69.45A6.1,6.1,0,0,0,162,136c0,21.86,23.31,30,38,30s38-8.14,38-30A6.1,6.1,0,0,0,237.57,133.77ZM56,186a36.89,36.89,0,0,1-17.48-4.56c-5.37-3.13-8.15-7.18-8.49-12.37l26-64.91,26,64.91C81.06,182.85,62.58,186,56,186Zm144-32a36.89,36.89,0,0,1-17.48-4.56c-5.37-3.13-8.15-7.18-8.49-12.37l26-64.91,26,64.91C225.06,150.85,206.58,154,200,154Z"/></svg></span>
+      <strong class="stat-num">&#8358;<span data-count="200">200</span>bn+</strong>
+      <p>AMCON assets restructured and realised</p>
+    </article>
+    <article class="stat stat-photo tilt reveal">
+      <img src="lagos-bridge.jpg" alt="" loading="lazy" width="960" height="651">
+      <div class="glass stat-glass">
+        <span class="stat-ico"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M128,26A102,102,0,1,0,230,128,102.12,102.12,0,0,0,128,26Zm90,102a89.55,89.55,0,0,1-7.46,35.86l-46.69-28.71a13.94,13.94,0,0,0-5.46-2l-22.82-3.07A14.06,14.06,0,0,0,121.06,138h-9.92a2,2,0,0,1-1.8-1.13l-3.8-7.86a13.94,13.94,0,0,0-9.66-7.59l-10.71-2.3L94.4,103a2,2,0,0,1,1.74-1h16.71a13.9,13.9,0,0,0,6.76-1.75l12.25-6.75a14.73,14.73,0,0,0,2.62-1.88l26.91-24.33a13.93,13.93,0,0,0,2.83-17.21L161,44.25A90.16,90.16,0,0,1,218,128ZM144.6,39.54l9.15,16.39a2,2,0,0,1-.41,2.46L126.43,82.72a1.84,1.84,0,0,1-.37.27l-12.25,6.76a2,2,0,0,1-1,.25H96.14A14,14,0,0,0,84,97L73.18,115.91a2,2,0,0,1-.19-.35L61.5,84.89a2,2,0,0,1,0-1.48L72.68,57.06A89.9,89.9,0,0,1,144.6,39.54ZM38,128A89.52,89.52,0,0,1,49.38,84.23a13.85,13.85,0,0,0,.89,4.87l11.49,30.67a13.94,13.94,0,0,0,10.16,8.78l21.44,4.6a2,2,0,0,1,1.38,1.09l3.8,7.86a14.07,14.07,0,0,0,12.6,7.9h4.56l-8.49,19a14,14,0,0,0,2.51,15.2l.1.11,19.68,20.26a2,2,0,0,1,.46,1.7L127.7,218A90.1,90.1,0,0,1,38,128Zm102.08,89.19,1.67-8.6a14.07,14.07,0,0,0-3.47-12.16l-.1-.11L118.5,176.06a2,2,0,0,1-.33-2.14l13.7-30.73A2,2,0,0,1,134,142l22.82,3.08a2,2,0,0,1,.78.27L205,174.55A90.18,90.18,0,0,1,140.08,217.19Z"/></svg></span>
+        <p><strong>Global partners</strong><br>A large European institutional NPL investor and a US intermediary</p>
+      </div>
+    </article>
+  </section>
+
+  <!-- MARQUEE: who we serve -->
+  <div class="marquee" aria-label="Lenders, borrowers, investors, deposit money banks, corporate turnarounds, alternative assets">
+    <div class="marquee-track" aria-hidden="true">
+              <span>Lenders</span><img src="logo.png" alt="" width="26" height="25">
+              <span>Borrowers</span><img src="logo.png" alt="" width="26" height="25">
+              <span>Investors</span><img src="logo.png" alt="" width="26" height="25">
+              <span>Deposit money banks</span><img src="logo.png" alt="" width="26" height="25">
+              <span>Corporate turnarounds</span><img src="logo.png" alt="" width="26" height="25">
+              <span>Alternative assets</span><img src="logo.png" alt="" width="26" height="25">
+              <span>Lenders</span><img src="logo.png" alt="" width="26" height="25">
+              <span>Borrowers</span><img src="logo.png" alt="" width="26" height="25">
+              <span>Investors</span><img src="logo.png" alt="" width="26" height="25">
+              <span>Deposit money banks</span><img src="logo.png" alt="" width="26" height="25">
+              <span>Corporate turnarounds</span><img src="logo.png" alt="" width="26" height="25">
+              <span>Alternative assets</span><img src="logo.png" alt="" width="26" height="25">
+          </div>
+  </div>
+
+  <!-- ABOUT: statement that lights up as you read, photo with glass badge -->
+  <section class="section wrap about" id="about">
+    <div class="about-copy">
+      <p class="statement" data-words>FCAAL is a specialist in distressed debt. We resolve, restructure and manage non-performing loans, backed by Frontier Capital Limited, its partners and a wide network of investors.</p>
+      <ul class="audience">
+                  <li class="reveal">
+            <span class="aud-ico"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M240,210H222V96a14,14,0,0,0-14-14H142V32a14,14,0,0,0-21.77-11.64l-80,53.33A14,14,0,0,0,34,85.34V210H16a6,6,0,0,0,0,12H240a6,6,0,0,0,0-12ZM208,94a2,2,0,0,1,2,2V210H142V94ZM46,85.34a2,2,0,0,1,.89-1.66l80-53.34A2,2,0,0,1,130,32V210H46ZM110,112v16a6,6,0,0,1-12,0V112a6,6,0,0,1,12,0Zm-32,0v16a6,6,0,0,1-12,0V112a6,6,0,0,1,12,0Zm0,56v16a6,6,0,0,1-12,0V168a6,6,0,0,1,12,0Zm32,0v16a6,6,0,0,1-12,0V168a6,6,0,0,1,12,0Z"/></svg></span>
+            <strong>Lenders</strong>
+            <p>Strengthen your balance sheet by resolving or selling non-performing loans.</p>
+          </li>
+                  <li class="reveal">
+            <span class="aud-ico"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M252.51,108.8,227,57.75a14,14,0,0,0-18.78-6.27L182.66,64.26,129.53,50.2a6.1,6.1,0,0,0-3.06,0L73.34,64.26,47.79,51.48A14,14,0,0,0,29,57.75L3.49,108.8a14,14,0,0,0,6.26,18.78L36.9,141.16l55.61,39.72a6,6,0,0,0,2,.94l64,16A6.08,6.08,0,0,0,160,198a6,6,0,0,0,4.24-1.76l55.31-55.31,26.7-13.35a14,14,0,0,0,6.26-18.78Zm-53,35.16-35.8-28.68a6,6,0,0,0-8,.45c-18.65,18.79-39.5,16.42-52.79,7.92a2,2,0,0,1-.94-1.5,1.9,1.9,0,0,1,.51-1.55L146.43,78h33.86l28.41,56.82ZM14.11,115.69a2,2,0,0,1,.11-1.52L39.74,63.11a2,2,0,0,1,1.8-1.1,2,2,0,0,1,.89.21l22.21,11.1L37.32,128l-22.21-11.1A2,2,0,0,1,14.11,115.69Zm144.05,69.67-59.6-14.9L47.66,134.1,76.84,75.75,128,62.21l14.8,3.92a5.92,5.92,0,0,0-3,1.57L94.1,112.05a14,14,0,0,0,2.39,21.72c20.22,12.92,44.75,10.49,63.8-5.89L191,152.5Zm83.73-69.67a2,2,0,0,1-1,1.16L218.68,128,191.36,73.32l22.21-11.1a2,2,0,0,1,1.53-.11,2,2,0,0,1,1.16,1l25.52,51.06A2,2,0,0,1,241.89,115.69Zm-112,101.76a6,6,0,0,1-7.27,4.37L80.89,211.39a5.88,5.88,0,0,1-2-.94L52.52,191.64a6,6,0,1,1,7-9.77L84.91,200l40.61,10.15A6,6,0,0,1,129.88,217.45Z"/></svg></span>
+            <strong>Borrowers</strong>
+            <p>Practical restructuring that keeps viable businesses running.</p>
+          </li>
+                  <li class="reveal">
+            <span class="aud-ico"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M238,56v64a6,6,0,0,1-12,0V70.48l-85.76,85.76a6,6,0,0,1-8.48,0L96,120.49,28.24,188.24a6,6,0,0,1-8.48-8.48l72-72a6,6,0,0,1,8.48,0L136,143.51,217.52,62H168a6,6,0,0,1,0-12h64A6,6,0,0,1,238,56Z"/></svg></span>
+            <strong>Investors</strong>
+            <p>Access a new alternative asset class with experienced managers.</p>
+          </li>
+              </ul>
+    </div>
+    <figure class="about-media reveal">
+      <img src="about-business.jpg" alt="A business professional reading the financial news" loading="lazy" width="1200" height="800">
+      <figcaption class="glass about-badge"><span class="badge-ico"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M224.42,104.2c-3.9-4.07-7.93-8.27-9.55-12.18-1.5-3.63-1.58-9-1.67-14.68-.14-9.38-.3-20-7.42-27.12S188,42.94,178.66,42.8c-5.68-.09-11-.17-14.68-1.67-3.91-1.62-8.11-5.65-12.18-9.55C145.16,25.22,137.64,18,128,18s-17.16,7.22-23.8,13.58c-4.07,3.9-8.27,7.93-12.18,9.55-3.63,1.5-9,1.58-14.68,1.67-9.38.14-20,.3-27.12,7.42S42.94,68,42.8,77.34c-.09,5.68-.17,11-1.67,14.68-1.62,3.91-5.65,8.11-9.55,12.18C25.22,110.84,18,118.36,18,128s7.22,17.16,13.58,23.8c3.9,4.07,7.93,8.27,9.55,12.18,1.5,3.63,1.58,9,1.67,14.68.14,9.38.3,20,7.42,27.12S68,213.06,77.34,213.2c5.68.09,11,.17,14.68,1.67,3.91,1.62,8.11,5.65,12.18,9.55C110.84,230.78,118.36,238,128,238s17.16-7.22,23.8-13.58c4.07-3.9,8.27-7.93,12.18-9.55,3.63-1.5,9-1.58,14.68-1.67,9.38-.14,20-.3,27.12-7.42s7.28-17.74,7.42-27.12c.09-5.68.17-11,1.67-14.68,1.62-3.91,5.65-8.11,9.55-12.18C230.78,145.16,238,137.64,238,128S230.78,110.84,224.42,104.2Zm-8.66,39.3c-4.67,4.86-9.5,9.9-12,15.9-2.38,5.74-2.48,12.52-2.58,19.08-.11,7.44-.23,15.14-3.9,18.82s-11.38,3.79-18.82,3.9c-6.56.1-13.34.2-19.08,2.58-6,2.48-11,7.31-15.91,12-5.25,5-10.68,10.24-15.49,10.24s-10.24-5.21-15.5-10.24c-4.86-4.67-9.9-9.5-15.9-12-5.74-2.38-12.52-2.48-19.08-2.58-7.44-.11-15.14-.23-18.82-3.9s-3.79-11.38-3.9-18.82c-.1-6.56-.2-13.34-2.58-19.08-2.48-6-7.31-11-12-15.91C35.21,138.24,30,132.81,30,128s5.21-10.24,10.24-15.5c4.67-4.86,9.5-9.9,12-15.9,2.38-5.74,2.48-12.52,2.58-19.08.11-7.44.23-15.14,3.9-18.82s11.38-3.79,18.82-3.9c6.56-.1,13.34-.2,19.08-2.58,6-2.48,11-7.31,15.91-12C117.76,35.21,123.19,30,128,30s10.24,5.21,15.5,10.24c4.86,4.67,9.9,9.5,15.9,12,5.74,2.38,12.52,2.48,19.08,2.58,7.44.11,15.14.23,18.82,3.9s3.79,11.38,3.9,18.82c.1,6.56.2,13.34,2.58,19.08,2.48,6,7.31,11,12,15.91,5,5.25,10.24,10.68,10.24,15.49S220.79,138.24,215.76,143.5ZM172.24,99.76a6,6,0,0,1,0,8.48l-56,56a6,6,0,0,1-8.48,0l-24-24a6,6,0,0,1,8.48-8.48L112,151.51l51.76-51.75A6,6,0,0,1,172.24,99.76Z"/></svg></span>Set up by Frontier Capital Limited and its partners</figcaption>
+    </figure>
+  </section>
+
+  <!-- SERVICES: deep indigo band with photo cards -->
+  <section class="section" id="services">
+    <div class="wrap">
+      <div class="band">
+        <div class="band-glow" aria-hidden="true"></div>
+        <div class="band-head">
+          <div>
+            <p class="tag tag-dark reveal">Our services</p>
+            <h2 class="reveal">Three ways we <em>unlock value.</em></h2>
+          </div>
+          <a class="btn-ghost btn-ghost-dark reveal" href="#contact">Talk to our team</a>
+        </div>
+        <div class="services">
+                      <article class="service tilt reveal">
+              <div class="service-img"><img src="service-npl.jpg" alt="" loading="lazy" width="1200" height="800"></div>
+              <div class="service-body">
+                <span class="service-ico"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M24,102H50v68H32a6,6,0,0,0,0,12H224a6,6,0,0,0,0-12H206V102h26a6,6,0,0,0,3.14-11.11l-104-64a6,6,0,0,0-6.28,0l-104,64A6,6,0,0,0,24,102Zm38,0H98v68H62Zm84,0v68H110V102Zm48,68H158V102h36ZM128,39l82.8,51H45.2ZM246,208a6,6,0,0,1-6,6H16a6,6,0,0,1,0-12H240A6,6,0,0,1,246,208Z"/></svg></span>
+                <h3>NPL Acquisitions</h3>
+                <p>We buy non-performing loan portfolios from deposit money banks. This helps lenders clean up their balance sheets and free up capital.</p>
+              </div>
+              <a class="service-arrow" href="#contact" aria-label="Ask about NPL Acquisitions"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M198,64V168a6,6,0,0,1-12,0V78.48L68.24,196.24a6,6,0,0,1-8.48-8.48L177.52,70H88a6,6,0,0,1,0-12H192A6,6,0,0,1,198,64Z"/></svg></a>
+            </article>
+                      <article class="service tilt reveal">
+              <div class="service-img"><img src="service-restructure.jpg" alt="" loading="lazy" width="1200" height="800"></div>
+              <div class="service-body">
+                <span class="service-ico"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M222,48V96a6,6,0,0,1-6,6H168a6,6,0,0,1,0-12h33.52L183.47,72a81.51,81.51,0,0,0-57.53-24h-.46A81.5,81.5,0,0,0,68.19,71.28a6,6,0,1,1-8.38-8.58,93.38,93.38,0,0,1,65.67-26.76H126a93.45,93.45,0,0,1,66,27.53l18,18V48a6,6,0,0,1,12,0ZM187.81,184.72a81.5,81.5,0,0,1-57.29,23.34h-.46a81.51,81.51,0,0,1-57.53-24L54.48,166H88a6,6,0,0,0,0-12H40a6,6,0,0,0-6,6v48a6,6,0,0,0,12,0V174.48l18,18.05a93.45,93.45,0,0,0,66,27.53h.52a93.38,93.38,0,0,0,65.67-26.76,6,6,0,1,0-8.38-8.58Z"/></svg></span>
+                <h3>Corporate Restructuring &amp; Resolution</h3>
+                <p>We resolve and restructure distressed debt, including corporate turnarounds that give viable businesses a second chance.</p>
+              </div>
+              <a class="service-arrow" href="#contact" aria-label="Ask about Corporate Restructuring &amp; Resolution"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M198,64V168a6,6,0,0,1-12,0V78.48L68.24,196.24a6,6,0,0,1-8.48-8.48L177.52,70H88a6,6,0,0,1,0-12H192A6,6,0,0,1,198,64Z"/></svg></a>
+            </article>
+                      <article class="service tilt reveal">
+              <div class="service-img"><img src="service-assets.jpg" alt="" loading="lazy" width="1200" height="800"></div>
+              <div class="service-body">
+                <span class="service-ico"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M212.24,171.76a6,6,0,0,1,0,8.48l-32,32a6,6,0,0,1-8.48-8.48L193.51,182H48a6,6,0,0,1,0-12H193.51l-21.75-21.76a6,6,0,0,1,8.48-8.48ZM75.76,116.24a6,6,0,0,0,8.48-8.48L62.49,86H208a6,6,0,0,0,0-12H62.49L84.24,52.24a6,6,0,0,0-8.48-8.48l-32,32a6,6,0,0,0,0,8.48Z"/></svg></span>
+                <h3>Asset Acquisitions &amp; Swaps</h3>
+                <p>We acquire collateral and structure collateral-driven debt swaps to unlock value tied up in hard assets.</p>
+              </div>
+              <a class="service-arrow" href="#contact" aria-label="Ask about Asset Acquisitions &amp; Swaps"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M198,64V168a6,6,0,0,1-12,0V78.48L68.24,196.24a6,6,0,0,1-8.48-8.48L177.52,70H88a6,6,0,0,1,0-12H192A6,6,0,0,1,198,64Z"/></svg></a>
+            </article>
+                  </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO: Lagos photograph with a glass card -->
+  <section class="section wrap" id="portfolio">
+    <div class="feature">
+      <img class="feature-bg" src="lagos-bridge.jpg" alt="Aerial view of Lagos" loading="lazy" width="960" height="651">
+      <div class="glass feature-card tilt reveal">
+        <h2>Scale, backed by <mark>real experience.</mark></h2>
+        <p>We help lenders strengthen their balance sheets and give investors access to a new alternative asset class.</p>
+        <ul class="checks">
+          <li><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,76.24l-128,128a6,6,0,0,1-8.48,0l-56-56a6,6,0,0,1,8.48-8.48L96,191.51,219.76,67.76a6,6,0,0,1,8.48,8.48Z"/></svg>Loan portfolios acquired from deposit money banks</li>
+          <li><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,76.24l-128,128a6,6,0,0,1-8.48,0l-56-56a6,6,0,0,1,8.48-8.48L96,191.51,219.76,67.76a6,6,0,0,1,8.48,8.48Z"/></svg>AMCON assets restructured and realised</li>
+          <li><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,76.24l-128,128a6,6,0,0,1-8.48,0l-56-56a6,6,0,0,1,8.48-8.48L96,191.51,219.76,67.76a6,6,0,0,1,8.48,8.48Z"/></svg>Multidisciplinary asset management teams</li>
+        </ul>
+        <a class="cta" href="#contact"><span class="cta-label">Discuss a portfolio</span><span class="cta-arrow"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M198,64V168a6,6,0,0,1-12,0V78.48L68.24,196.24a6,6,0,0,1-8.48-8.48L177.52,70H88a6,6,0,0,1,0-12H192A6,6,0,0,1,198,64Z"/></svg></span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PEOPLE -->
+  <section class="section wrap" id="people">
+    <div class="section-head">
+      <p class="tag reveal">Our people</p>
+      <h2 class="reveal">Leadership you can <em>trust.</em></h2>
+    </div>
+    <div class="people">
+              <article class="person tilt reveal">
+          <span class="ring"><span class="avatar">OO</span></span>
+          <h3>Olusegun Odubogun</h3>
+          <p class="role">Chairman of the Board</p>
+          <p class="note">Former CEO, Akintola Williams Deloitte and Deloitte West Africa</p>
+        </article>
+              <article class="person tilt reveal">
+          <span class="ring"><span class="avatar">OO</span></span>
+          <h3>Olutayo Oduwole</h3>
+          <p class="role">Chief Executive Officer</p>
+          <p class="note">FCAAL</p>
+        </article>
+              <article class="person tilt reveal">
+          <span class="ring"><span class="avatar">CN</span></span>
+          <h3>Charles Nyamali</h3>
+          <p class="role">Chief Operating Officer</p>
+          <p class="note">FCAAL</p>
+        </article>
+              <article class="person tilt reveal">
+          <span class="ring"><span class="avatar">NN</span></span>
+          <h3>Nicholas Nyamali</h3>
+          <p class="role">Group Managing Director</p>
+          <p class="note">Investment One Financial Services Limited</p>
+        </article>
+              <article class="person tilt reveal">
+          <span class="ring"><span class="avatar">DA</span></span>
+          <h3>Demola Aofolaju</h3>
+          <p class="role">Managing Director, Capital Management</p>
+          <p class="note">Investment One Financial Services Limited</p>
+        </article>
+          </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section wrap faq" id="faq">
+    <div class="faq-head">
+      <h2 class="reveal">Questions we <em>often hear.</em></h2>
+      <p class="reveal">Can't find your answer? Our team is happy to help.</p>
+      <a class="cta reveal" href="#contact"><span class="cta-label">Ask a question</span><span class="cta-arrow"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M198,64V168a6,6,0,0,1-12,0V78.48L68.24,196.24a6,6,0,0,1-8.48-8.48L177.52,70H88a6,6,0,0,1,0-12H192A6,6,0,0,1,198,64Z"/></svg></span></a>
+    </div>
+    <div class="faq-list">
+              <div class="faq-item reveal open">
+          <button class="faq-q" type="button" aria-expanded="true" aria-controls="faq-0" id="faq-b0">Who do you work with?<span class="faq-ico"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M222,128a6,6,0,0,1-6,6H134v82a6,6,0,0,1-12,0V134H40a6,6,0,0,1,0-12h82V40a6,6,0,0,1,12,0v82h82A6,6,0,0,1,222,128Z"/></svg></span></button>
+          <div class="faq-a" id="faq-0" role="region" aria-labelledby="faq-b0"><div><p>Lenders such as deposit money banks, borrowers whose businesses need their debt restructured, and investors looking for alternative assets.</p></div></div>
+        </div>
+              <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-1" id="faq-b1">What is an NPL acquisition?<span class="faq-ico"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M222,128a6,6,0,0,1-6,6H134v82a6,6,0,0,1-12,0V134H40a6,6,0,0,1,0-12h82V40a6,6,0,0,1,12,0v82h82A6,6,0,0,1,222,128Z"/></svg></span></button>
+          <div class="faq-a" id="faq-1" role="region" aria-labelledby="faq-b1"><div><p>We buy portfolios of non-performing loans from banks. The bank frees up capital and cleans up its balance sheet, and we then work to resolve the loans.</p></div></div>
+        </div>
+              <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-2" id="faq-b2">Can you help a business struggling with debt?<span class="faq-ico"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M222,128a6,6,0,0,1-6,6H134v82a6,6,0,0,1-12,0V134H40a6,6,0,0,1,0-12h82V40a6,6,0,0,1,12,0v82h82A6,6,0,0,1,222,128Z"/></svg></span></button>
+          <div class="faq-a" id="faq-2" role="region" aria-labelledby="faq-b2"><div><p>Yes. We restructure and resolve distressed debt, including corporate turnarounds that give viable businesses a second chance.</p></div></div>
+        </div>
+              <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-3" id="faq-b3">Where are you based?<span class="faq-ico"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M222,128a6,6,0,0,1-6,6H134v82a6,6,0,0,1-12,0V134H40a6,6,0,0,1,0-12h82V40a6,6,0,0,1,12,0v82h82A6,6,0,0,1,222,128Z"/></svg></span></button>
+          <div class="faq-a" id="faq-3" role="region" aria-labelledby="faq-b3"><div><p>Our office is at UBA House, 8th Floor, 57 Marina, Lagos. You can also reach us at info@fcaal.com.</p></div></div>
+        </div>
+          </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section wrap" id="contact">
+    <div class="contact">
+      <div class="contact-panel">
+        <img src="contact-suit.jpg" alt="" loading="lazy" width="1200" height="800">
+        <div class="contact-panel-inner">
+          <h2>Let's work <em>together.</em></h2>
+          <p>Tell us about your portfolio or situation. A member of our team will get back to you.</p>
+          <ul class="glass contact-list">
+            <li><span class="ci"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M128,66a38,38,0,1,0,38,38A38,38,0,0,0,128,66Zm0,64a26,26,0,1,1,26-26A26,26,0,0,1,128,130Zm0-112a86.1,86.1,0,0,0-86,86c0,30.91,14.34,63.74,41.47,94.94a252.32,252.32,0,0,0,41.09,38,6,6,0,0,0,6.88,0,252.32,252.32,0,0,0,41.09-38c27.13-31.2,41.47-64,41.47-94.94A86.1,86.1,0,0,0,128,18Zm0,206.51C113,212.93,54,163.62,54,104a74,74,0,0,1,148,0C202,163.62,143,212.93,128,224.51Z"/></svg></span><span>UBA House, 8th Floor, 57 Marina, Lagos, Nigeria<br><a href="https://maps.google.com/?q=UBA+House+57+Marina+Lagos" target="_blank" rel="noopener">Open in Google Maps</a></span></li>
+            <li><span class="ci"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M221.59,160.3l-47.24-21.17a14,14,0,0,0-13.28,1.22,4.81,4.81,0,0,0-.56.42l-24.69,21a1.88,1.88,0,0,1-1.68.06c-15.87-7.66-32.31-24-40-39.65a1.91,1.91,0,0,1,0-1.68l21.07-25a6.13,6.13,0,0,0,.42-.58,14,14,0,0,0,1.12-13.27L95.73,34.49a14,14,0,0,0-14.56-8.38A54.24,54.24,0,0,0,34,80c0,78.3,63.7,142,142,142a54.25,54.25,0,0,0,53.89-47.17A14,14,0,0,0,221.59,160.3ZM176,210C104.32,210,46,151.68,46,80A42.23,42.23,0,0,1,82.67,38h.23a2,2,0,0,1,1.84,1.31l21.1,47.11a2,2,0,0,1,0,1.67L84.73,113.15a4.73,4.73,0,0,0-.43.57,14,14,0,0,0-.91,13.73c8.87,18.16,27.17,36.32,45.53,45.19a14,14,0,0,0,13.77-1c.19-.13.38-.27.56-.42l24.68-21a1.92,1.92,0,0,1,1.6-.1l47.25,21.17a2,2,0,0,1,1.21,2A42.24,42.24,0,0,1,176,210Z"/></svg></span><a href="tel:+23412702298">+234 1 270 2298-9</a></li>
+            <li><span class="ci"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M224,50H32a6,6,0,0,0-6,6V192a14,14,0,0,0,14,14H216a14,14,0,0,0,14-14V56A6,6,0,0,0,224,50ZM208.58,62,128,135.86,47.42,62ZM216,194H40a2,2,0,0,1-2-2V69.64l86,78.78a6,6,0,0,0,8.1,0L218,69.64V192A2,2,0,0,1,216,194Z"/></svg></span><a href="mailto:info@fcaal.com">info@fcaal.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <form class="form reveal" action="#" method="post" data-preview="1" novalidate>
+        <h3>Send us a message</h3>
+        
+        <div class="hp" aria-hidden="true"><label>Leave blank <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+        <div class="field-row">
+          <div class="field"><label for="f-name">Full name</label><input id="f-name" name="name" required maxlength="100" autocomplete="name"></div>
+          <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" required maxlength="150" autocomplete="email"></div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="f-org">Organisation</label><input id="f-org" name="organisation" maxlength="150" autocomplete="organization"></div>
+          <div class="field"><label for="f-type">I am a</label>
+            <select id="f-type" name="type"><option>Lender</option><option>Borrower</option><option>Investor</option><option>Other</option></select>
+          </div>
+        </div>
+        <div class="field"><label for="f-msg">Message</label><textarea id="f-msg" name="message" rows="5" required maxlength="3000"></textarea></div>
+        <button class="cta cta-full" type="submit"><span class="cta-label">Send message</span><span class="cta-arrow"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M198,64V168a6,6,0,0,1-12,0V78.48L68.24,196.24a6,6,0,0,1-8.48-8.48L177.52,70H88a6,6,0,0,1,0-12H192A6,6,0,0,1,198,64Z"/></svg></span></button>
+        <p class="form-status " role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-cta">
+        <a class="brand brand-dark" href="#top"><span class="brand-logo"><img src="logo.png" alt="" width="34" height="32"></span><span class="brand-text"><strong>FCAAL</strong><small>Alternative Assets</small></span></a>
+        <h2>Ready to resolve a <em>distressed portfolio?</em></h2>
+        <a class="cta" href="#contact"><span class="cta-label">Contact us</span><span class="cta-arrow"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M198,64V168a6,6,0,0,1-12,0V78.48L68.24,196.24a6,6,0,0,1-8.48-8.48L177.52,70H88a6,6,0,0,1,0-12H192A6,6,0,0,1,198,64Z"/></svg></span></a>
+      </div>
+      <div class="footer-cols">
+        <div>
+          <h3>Visit</h3>
+          <p>UBA House, 8th Floor<br>57 Marina<br>Lagos, Nigeria</p>
+        </div>
+        <div>
+          <h3>Talk to us</h3>
+          <p><a href="tel:+23412702298">+234 1 270 2298-9</a><br><a href="mailto:info@fcaal.com">info@fcaal.com</a></p>
+        </div>
+      </div>
+    </div>
+    <ul class="footer-links">
+      <li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#portfolio">Portfolio</a></li><li><a href="#people">People</a></li><li><a href="#contact">Contact</a></li>      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <div class="footer-base">
+      <span>&copy; 2018-2026 Frontier Capital Alternative Assets Limited. Set up by Frontier Capital Limited and its partners.</span>
+      <a href="#top">Back to top</a>
+    </div>
+  </div>
+</footer>
+<div class="demo-badge">Design preview by Descasio</div><script>
+(function () {
+  var doc = document.documentElement;
+  var body = document.body;
+  doc.classList.add('js');
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  var hasIO = 'IntersectionObserver' in window;
+
+  /* ---------- Hero headline: wrap each word so it can rise out of a mask ---------- */
+  var title = document.querySelector('[data-split]');
+  if (title) {
+    var n = 0;
+    (function walk(node) {
+      Array.prototype.slice.call(node.childNodes).forEach(function (child) {
+        if (child.nodeType === 3) {
+          var frag = document.createDocumentFragment();
+          child.textContent.split(/(\s+)/).forEach(function (part) {
+            if (!part) return;
+            if (/^\s+$/.test(part)) { frag.appendChild(document.createTextNode(' ')); return; }
+            var w = document.createElement('span'); w.className = 'word';
+            var inner = document.createElement('span'); inner.textContent = part; inner.style.setProperty('--i', n++);
+            w.appendChild(inner); frag.appendChild(w);
+          });
+          node.replaceChild(frag, child);
+        } else if (child.nodeType === 1) { walk(child); }
+      });
+    })(title);
+  }
+
+  /* ---------- Menu ---------- */
+  var burger = document.querySelector('.burger');
+  var menu = document.getElementById('menu');
+  var nav = document.querySelector('.nav');
+  function setMenu(open) {
+    body.classList.toggle('menu-open', open);
+    burger.setAttribute('aria-expanded', open);
+    burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    menu.setAttribute('aria-hidden', !open);
+    body.style.overflow = open ? 'hidden' : '';
+  }
+  burger.addEventListener('click', function () { setMenu(!body.classList.contains('menu-open')); });
+  menu.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setMenu(false); });
+
+  /* ---------- FAQ accordion ---------- */
+  document.querySelectorAll('.faq-q').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var item = btn.closest('.faq-item');
+      var open = !item.classList.contains('open');
+      item.classList.toggle('open', open);
+      btn.setAttribute('aria-expanded', open);
+    });
+  });
+
+  /* ---------- Statement that lights up as you read (CSS scroll timeline) ---------- */
+  var statement = document.querySelector('[data-words]');
+  if (statement && window.CSS && CSS.supports('animation-timeline: view()')) {
+    var parts = statement.textContent.trim().split(/\s+/), total = parts.length;
+    statement.textContent = '';
+    parts.forEach(function (p, i) {
+      var s = document.createElement('span'); s.className = 'w'; s.textContent = p;
+      var a = 12 + (i / total) * 40;
+      s.style.animationRange = 'cover ' + a.toFixed(1) + '% cover ' + (a + 4).toFixed(1) + '%';
+      statement.appendChild(s);
+      if (i < total - 1) statement.appendChild(document.createTextNode(' '));
+    });
+    statement.setAttribute('data-ready', '');
+  }
+
+  if (hasIO) {
+    /* Reveal sections in reading order */
+    var revealer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        var idx = Array.prototype.indexOf.call(en.target.parentNode.children, en.target);
+        en.target.style.transitionDelay = Math.min(idx, 5) * 80 + 'ms';
+        en.target.classList.add('in');
+        revealer.unobserve(en.target);
+        setTimeout(function () { en.target.style.transitionDelay = ''; }, 1400);
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    document.querySelectorAll('.reveal').forEach(function (el) { revealer.observe(el); });
+
+    /* Highlight the current section in the menu */
+    var links = document.querySelectorAll('.nav-links a');
+    var spy = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) links.forEach(function (l) { l.classList.toggle('active', l.getAttribute('href') === '#' + en.target.id); });
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    document.querySelectorAll('main section[id]').forEach(function (s) { spy.observe(s); });
+
+    /* Nav: light text over the hero, solid glass after it */
+    var hero = document.querySelector('.hero');
+    if (hero) {
+      var navWatch = new IntersectionObserver(function (en) {
+        nav.classList.toggle('on-dark', en[0].isIntersecting);
+      }, { rootMargin: '-90px 0px -100% 0px' });
+      navWatch.observe(hero);
+    }
+
+    /* Figures count up the first time they are seen */
+    var countWatch = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        var el = en.target, end = +el.getAttribute('data-count'), t0 = null, dur = 1600;
+        countWatch.unobserve(el);
+        el.textContent = '0';
+        function step(t) {
+          if (!t0) t0 = t;
+          var p = Math.min((t - t0) / dur, 1);
+          el.textContent = Math.round(end * (1 - Math.pow(1 - p, 4)));
+          if (p < 1) requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
+      });
+    }, { threshold: 0.6 });
+    document.querySelectorAll('[data-count]').forEach(function (el) { countWatch.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); });
+  }
+
+  /* ---------- Contact form: send without leaving the page ---------- */
+  var form = document.querySelector('.form');
+  if (form && window.fetch) {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var status = form.querySelector('.form-status');
+      var btn = form.querySelector('button[type=submit]');
+      if (!form.checkValidity()) {
+        status.className = 'form-status err';
+        status.textContent = 'Please enter your name, a valid email and a message.';
+        return;
+      }
+      if (form.dataset.preview) {
+        status.className = 'form-status ok';
+        status.textContent = 'Design preview: on the live site, this message is emailed to the FCAAL team.';
+        return;
+      }
+      btn.disabled = true;
+      status.className = 'form-status';
+      status.textContent = 'Sending...';
+      fetch(form.action, { method: 'POST', body: new FormData(form), headers: { 'X-Requested-With': 'XMLHttpRequest' } })
+        .then(function (r) { return r.json(); })
+        .then(function (d) {
+          status.className = 'form-status ' + (d.ok ? 'ok' : 'err');
+          status.textContent = d.message;
+          if (d.ok) form.reset();
+        })
+        .catch(function () {
+          status.className = 'form-status err';
+          status.textContent = 'Sorry, something went wrong. Please email us directly.';
+        })
+        .finally(function () { btn.disabled = false; });
+    });
+  }
+
+  if (!finePointer) return;
+
+  /* ---------- Light that follows the pointer across surfaces ---------- */
+  document.querySelectorAll('.glass, .service, .stat-indigo, .person').forEach(function (el) {
+    el.addEventListener('pointermove', function (e) {
+      var r = el.getBoundingClientRect();
+      el.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+      el.style.setProperty('--my', (e.clientY - r.top) + 'px');
+      el.classList.add('lit');
+    });
+    el.addEventListener('pointerleave', function () { el.classList.remove('lit'); });
+  });
+
+  if (reduce) return;
+
+  /* ---------- Soft 3D tilt (max 5 degrees) ---------- */
+  document.querySelectorAll('.tilt').forEach(function (el) {
+    el.addEventListener('pointerenter', function () { el.style.transition = 'transform .25s cubic-bezier(.23,1,.32,1)'; });
+    el.addEventListener('pointermove', function (e) {
+      var r = el.getBoundingClientRect();
+      var x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+      el.style.transform = 'perspective(1100px) rotateX(' + (-y * 5).toFixed(2) + 'deg) rotateY(' + (x * 5).toFixed(2) + 'deg) translateY(-6px)';
+    });
+    el.addEventListener('pointerleave', function () {
+      el.style.transition = 'transform .8s cubic-bezier(.23,1,.32,1)';
+      el.style.transform = '';
+    });
+  });
+
+  /* ---------- Magnetic buttons ---------- */
+  document.querySelectorAll('.cta, .btn-ghost').forEach(function (btn) {
+    btn.addEventListener('pointermove', function (e) {
+      var r = btn.getBoundingClientRect();
+      var x = Math.max(-8, Math.min(8, (e.clientX - r.left - r.width / 2) * 0.2));
+      var y = Math.max(-6, Math.min(6, (e.clientY - r.top - r.height / 2) * 0.35));
+      btn.style.translate = x.toFixed(1) + 'px ' + y.toFixed(1) + 'px';
+    });
+    btn.addEventListener('pointerleave', function () { btn.style.translate = ''; });
+  });
+
+  /* ---------- Hero depth: sky drifts against the pointer (smoothed) ---------- */
+  var heroEl = document.querySelector('.hero');
+  var media = document.querySelector('.hero-media');
+  var inner = document.querySelector('.hero-inner');
+  if (heroEl && media) {
+    var tx = 0, ty = 0, cx = 0, cy = 0, running = false;
+    function loop() {
+      cx += (tx - cx) * 0.07; cy += (ty - cy) * 0.07;
+      media.style.translate = (cx * -22).toFixed(2) + 'px ' + (cy * -14).toFixed(2) + 'px';
+      if (inner) inner.style.translate = (cx * 8).toFixed(2) + 'px ' + (cy * 6).toFixed(2) + 'px';
+      if (Math.abs(tx - cx) > 0.001 || Math.abs(ty - cy) > 0.001) requestAnimationFrame(loop); else running = false;
+    }
+    function kick() { if (!running) { running = true; requestAnimationFrame(loop); } }
+    heroEl.addEventListener('pointermove', function (e) {
+      var r = heroEl.getBoundingClientRect();
+      tx = (e.clientX - r.left) / r.width - 0.5; ty = (e.clientY - r.top) / r.height - 0.5; kick();
+    });
+    heroEl.addEventListener('pointerleave', function () { tx = 0; ty = 0; kick(); });
+  }
+})();
+
+</script>
+</body>
+</html>
