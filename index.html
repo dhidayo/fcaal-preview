@@ -15,11 +15,11 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="assets/img/hero-sky.jpg">
-<link rel="stylesheet" href="assets/css/style.css?v=2">
+<link rel="stylesheet" href="assets/css/style.css?v=3">
 <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
-<div class="mesh" aria-hidden="true"></div>
+<div class="mesh" aria-hidden="true"><i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i></div>
 
 <header class="nav-wrap">
   <nav class="nav" aria-label="Main">
@@ -57,19 +57,19 @@
   <section class="hero">
     <div class="hero-media" aria-hidden="true"></div>
     <div class="wrap hero-inner">
-      <div class="glass hero-panel reveal">
-        <p class="eyebrow">Distressed debt and alternative assets</p>
-        <h1>Turning bad loans into <span class="hl">good outcomes.</span></h1>
-        <p class="lead">We help lenders, borrowers and investors resolve non-performing loans with practical, creative solutions.</p>
-        <div class="actions">
-          <a class="btn btn-primary" href="#contact">Contact us <svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M198,64V168a6,6,0,0,1-12,0V78.48L68.24,196.24a6,6,0,0,1-8.48-8.48L177.52,70H88a6,6,0,0,1,0-12H192A6,6,0,0,1,198,64Z"/></svg></a>
+      <div class="glass hero-panel rise" style="--i:0">
+        <p class="eyebrow rise" style="--i:1">Distressed debt and alternative assets</p>
+        <h1 class="rise" style="--i:2">Turning bad loans into <span class="hl">good outcomes.</span></h1>
+        <p class="lead rise" style="--i:3">We help lenders, borrowers and investors resolve non-performing loans with practical, creative solutions.</p>
+        <div class="actions rise" style="--i:4">
+          <a class="btn btn-primary magnetic" href="#contact">Contact us <svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M198,64V168a6,6,0,0,1-12,0V78.48L68.24,196.24a6,6,0,0,1-8.48-8.48L177.52,70H88a6,6,0,0,1,0-12H192A6,6,0,0,1,198,64Z"/></svg></a>
           <a class="btn btn-glass" href="#services">Our services</a>
         </div>
       </div>
-      <div class="glass hero-stat reveal">
+      <div class="glass hero-stat rise" style="--i:6">
         <span class="hero-stat-ico"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M237.57,133.77l-32-80h0a6,6,0,0,0-6.86-3.63L134,64.52V40a6,6,0,0,0-12,0V67.19l-67.3,15a6,6,0,0,0-4.27,3.63h0v0l-32,80A6.1,6.1,0,0,0,18,168c0,21.86,23.31,30,38,30s38-8.14,38-30a6.1,6.1,0,0,0-.43-2.23L64.19,92.33,122,79.48V210H104a6,6,0,0,0,0,12h48a6,6,0,0,0,0-12H134V76.81l56.21-12.49-27.78,69.45A6.1,6.1,0,0,0,162,136c0,21.86,23.31,30,38,30s38-8.14,38-30A6.1,6.1,0,0,0,237.57,133.77ZM56,186a36.89,36.89,0,0,1-17.48-4.56c-5.37-3.13-8.15-7.18-8.49-12.37l26-64.91,26,64.91C81.06,182.85,62.58,186,56,186Zm144-32a36.89,36.89,0,0,1-17.48-4.56c-5.37-3.13-8.15-7.18-8.49-12.37l26-64.91,26,64.91C225.06,150.85,206.58,154,200,154Z"/></svg></span>
         <div>
-          <strong>&#8358;200bn+</strong>
+          <strong>&#8358;<span data-count="200">200</span>bn+</strong>
           <span>AMCON assets restructured and realised</span>
         </div>
       </div>
@@ -105,7 +105,7 @@
   <section class="section wrap" id="services">
     <h2 class="section-title reveal">What we do</h2>
     <div class="bento">
-      <article class="tile tile-photo reveal">
+      <article class="tile tile-photo tilt reveal">
         <img src="assets/img/service-npl.jpg" alt="" loading="lazy" width="1400" height="933">
         <div class="glass tile-body">
           <span class="tile-ico"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M24,102H50v68H32a6,6,0,0,0,0,12H224a6,6,0,0,0,0-12H206V102h26a6,6,0,0,0,3.14-11.11l-104-64a6,6,0,0,0-6.28,0l-104,64A6,6,0,0,0,24,102Zm38,0H98v68H62Zm84,0v68H110V102Zm48,68H158V102h36ZM128,39l82.8,51H45.2ZM246,208a6,6,0,0,1-6,6H16a6,6,0,0,1,0-12H240A6,6,0,0,1,246,208Z"/></svg></span>
@@ -113,12 +113,12 @@
           <p>We buy non-performing loan portfolios from deposit money banks. This helps lenders clean up their balance sheets and free up capital.</p>
         </div>
       </article>
-      <article class="tile tile-brand reveal">
+      <article class="tile tile-brand tilt reveal">
         <span class="tile-ico"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M222,48V96a6,6,0,0,1-6,6H168a6,6,0,0,1,0-12h33.52L183.47,72a81.51,81.51,0,0,0-57.53-24h-.46A81.5,81.5,0,0,0,68.19,71.28a6,6,0,1,1-8.38-8.58,93.38,93.38,0,0,1,65.67-26.76H126a93.45,93.45,0,0,1,66,27.53l18,18V48a6,6,0,0,1,12,0ZM187.81,184.72a81.5,81.5,0,0,1-57.29,23.34h-.46a81.51,81.51,0,0,1-57.53-24L54.48,166H88a6,6,0,0,0,0-12H40a6,6,0,0,0-6,6v48a6,6,0,0,0,12,0V174.48l18,18.05a93.45,93.45,0,0,0,66,27.53h.52a93.38,93.38,0,0,0,65.67-26.76,6,6,0,1,0-8.38-8.58Z"/></svg></span>
         <h3>Corporate Restructuring &amp; Resolution</h3>
         <p>We resolve and restructure distressed debt, including corporate turnarounds that give viable businesses a second chance.</p>
       </article>
-      <article class="tile tile-glass glass reveal">
+      <article class="tile tile-glass glass tilt reveal">
         <span class="tile-ico"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M212.24,171.76a6,6,0,0,1,0,8.48l-32,32a6,6,0,0,1-8.48-8.48L193.51,182H48a6,6,0,0,1,0-12H193.51l-21.75-21.76a6,6,0,0,1,8.48-8.48ZM75.76,116.24a6,6,0,0,0,8.48-8.48L62.49,86H208a6,6,0,0,0,0-12H62.49L84.24,52.24a6,6,0,0,0-8.48-8.48l-32,32a6,6,0,0,0,0,8.48Z"/></svg></span>
         <h3>Asset Acquisitions &amp; Swaps</h3>
         <p>We acquire collateral and structure collateral-driven debt swaps to unlock value tied up in hard assets.</p>
@@ -137,7 +137,7 @@
           <p>We help lenders strengthen their balance sheets and give investors access to a new alternative asset class.</p>
         </div>
         <div class="figures">
-          <div class="glass figure"><strong>&#8358;400bn+</strong><span>Assets under management</span></div>
+          <div class="glass figure"><strong>&#8358;<span data-count="400">400</span>bn+</strong><span>Assets under management</span></div>
           <div class="glass figure"><span class="fig-ico"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M128,26A102,102,0,1,0,230,128,102.12,102.12,0,0,0,128,26Zm90,102a89.55,89.55,0,0,1-7.46,35.86l-46.69-28.71a13.94,13.94,0,0,0-5.46-2l-22.82-3.07A14.06,14.06,0,0,0,121.06,138h-9.92a2,2,0,0,1-1.8-1.13l-3.8-7.86a13.94,13.94,0,0,0-9.66-7.59l-10.71-2.3L94.4,103a2,2,0,0,1,1.74-1h16.71a13.9,13.9,0,0,0,6.76-1.75l12.25-6.75a14.73,14.73,0,0,0,2.62-1.88l26.91-24.33a13.93,13.93,0,0,0,2.83-17.21L161,44.25A90.16,90.16,0,0,1,218,128ZM144.6,39.54l9.15,16.39a2,2,0,0,1-.41,2.46L126.43,82.72a1.84,1.84,0,0,1-.37.27l-12.25,6.76a2,2,0,0,1-1,.25H96.14A14,14,0,0,0,84,97L73.18,115.91a2,2,0,0,1-.19-.35L61.5,84.89a2,2,0,0,1,0-1.48L72.68,57.06A89.9,89.9,0,0,1,144.6,39.54ZM38,128A89.52,89.52,0,0,1,49.38,84.23a13.85,13.85,0,0,0,.89,4.87l11.49,30.67a13.94,13.94,0,0,0,10.16,8.78l21.44,4.6a2,2,0,0,1,1.38,1.09l3.8,7.86a14.07,14.07,0,0,0,12.6,7.9h4.56l-8.49,19a14,14,0,0,0,2.51,15.2l.1.11,19.68,20.26a2,2,0,0,1,.46,1.7L127.7,218A90.1,90.1,0,0,1,38,128Zm102.08,89.19,1.67-8.6a14.07,14.07,0,0,0-3.47-12.16l-.1-.11L118.5,176.06a2,2,0,0,1-.33-2.14l13.7-30.73A2,2,0,0,1,134,142l22.82,3.08a2,2,0,0,1,.78.27L205,174.55A90.18,90.18,0,0,1,140.08,217.19Z"/></svg></span><span>Partners include a large European institutional NPL investor and a US intermediary</span></div>
         </div>
       </div>
@@ -148,14 +148,14 @@
   <section class="section wrap" id="people">
     <h2 class="section-title reveal">The people behind FCAAL</h2>
     <div class="people">
-            <article class="glass person person-lead reveal">
+            <article class="glass person person-lead tilt reveal">
         <span class="avatar avatar-lg">OO</span>
         <h3>Olusegun Odubogun</h3>
         <p class="role">Chairman of the Board</p>
         <p>Former CEO, Akintola Williams Deloitte and Deloitte West Africa</p>
       </article>
       <div class="people-grid">
-                  <article class="glass person reveal">
+                  <article class="glass person tilt reveal">
             <span class="avatar">OO</span>
             <div>
               <h3>Olutayo Oduwole</h3>
@@ -163,7 +163,7 @@
               <p class="note">FCAAL</p>
             </div>
           </article>
-                  <article class="glass person reveal">
+                  <article class="glass person tilt reveal">
             <span class="avatar">CN</span>
             <div>
               <h3>Charles Nyamali</h3>
@@ -171,7 +171,7 @@
               <p class="note">FCAAL</p>
             </div>
           </article>
-                  <article class="glass person reveal">
+                  <article class="glass person tilt reveal">
             <span class="avatar">NN</span>
             <div>
               <h3>Nicholas Nyamali</h3>
@@ -179,7 +179,7 @@
               <p class="note">Investment One Financial Services Limited</p>
             </div>
           </article>
-                  <article class="glass person reveal">
+                  <article class="glass person tilt reveal">
             <span class="avatar">DA</span>
             <div>
               <h3>Demola Aofolaju</h3>
@@ -250,6 +250,6 @@
     <a href="#top">Back to top</a>
   </div>
 </footer>
-<div class="demo-badge">Design preview by Descasio</div><script src="assets/js/main.js?v=2" defer></script>
+<div class="demo-badge">Design preview by Descasio</div><script src="assets/js/main.js?v=3" defer></script>
 </body>
 </html>
